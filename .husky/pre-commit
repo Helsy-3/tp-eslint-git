@@ -1,1 +1,2 @@
-"npx eslint ." 
+#!/bin/sh
+./node_modules/.bin/eslint .

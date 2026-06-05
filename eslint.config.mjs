@@ -3,6 +3,9 @@ import js from "@eslint/js";
 
 export default [
   {
+    ignores: ["eslint.config.mjs"]
+  },
+  {
     files: ["**/*.{js,mjs,cjs}"],
     plugins: { js },
     languageOptions: {
@@ -15,8 +18,15 @@ export default [
       "quotes": ["error", "single"],
       "semi": ["error", "always"],
       "no-console": "warn",
-      "no-unused-vars": "error"
+      "no-unused-vars": "error",
+      "eqeqeq": ["error", "always"],
+      "curly": ["error", "all"],
+      "space-before-function-paren": ["error", "never"],
+      "comma-dangle": ["error", "never"],
+      "object-curly-spacing": ["error", "always"],
+      "array-bracket-spacing": ["error", "never"]
     }
   },
   js.configs.recommended
 ];
+
